@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-Incriminating Bug Lines: The Long Comedy Jam (make.fun entry).
+"""Self-Incriminating Bug Lines: one subject line, confessed plainly.
 
 Writes one bug-report subject line to /output/entry.txt. The line is
 chosen from a small original candidate pool by a rubric taken from the
